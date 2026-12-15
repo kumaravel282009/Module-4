@@ -1,0 +1,6 @@
+The sun rises in the east.
+A boy is playing there.
+There is a playground.
+An aeroplane is in the sky.
+The sky is blue.
+Python is easy to learn.
